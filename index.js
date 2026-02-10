@@ -101,11 +101,10 @@ app.post("/bfhl", async (req, res) => {
         }
       );
 
-      const text =
-        response.data.candidates[0].content.parts[0].text;
+    
 
-      
-      result = text.trim().split(/\s+/)[0].replace(/[^a-zA-Z]/g, "");
+      result = response.data.candidates[0].content.parts[0].text;
+
     }
 
     else {
